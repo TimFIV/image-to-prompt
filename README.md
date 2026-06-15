@@ -10,8 +10,7 @@ English | [中文](#中文说明)
 
 ## Screenshot
 
-<!-- Add your screenshot here -->
-<!-- ![Screenshot](screenshot.png) -->
+![Screenshot](screenshot.png)
 
 ## Features
 
