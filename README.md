@@ -8,6 +8,11 @@ AI-powered image-to-prompt desktop tool. Convert images into structured, reusabl
 
 English | [中文](#中文说明)
 
+## Screenshot
+
+<!-- Add your screenshot here -->
+<!-- ![Screenshot](screenshot.png) -->
+
 ## Features
 
 - **Multi-language Prompts** - Chinese, English, Japanese detailed prompts
